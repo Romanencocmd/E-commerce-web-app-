@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.py[cod]
+Frontend/node_modules/
+Frontend/dist/
+.server-logs/

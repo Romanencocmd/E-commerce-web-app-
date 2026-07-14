@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Stoneware Dinner Set</title>
+  <desc id="desc">A matte glazed stoneware dinner set with coupe plates and bowls on a dark table.</desc>
+  <defs>
+    <radialGradient id="plateGlow" cx="48%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#f2eee5"/>
+      <stop offset="58%" stop-color="#bcb4a8"/>
+      <stop offset="100%" stop-color="#4a4641"/>
+    </radialGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="48%" stop-color="#25231f"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset="46%" stop-color="#d5cec4" stop-opacity=".78"/>
+      <stop offset="100%" stop-color="#746d64" stop-opacity=".88"/>
+    </linearGradient>
+    <filter id="softShadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#000000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="900" height="675" fill="url(#table)"/>
+  <path d="M0 0h900v675H0z" fill="#ffffff" opacity=".025"/>
+  <circle cx="174" cy="120" r="190" fill="#ffffff" opacity=".05"/>
+  <circle cx="720" cy="565" r="260" fill="#ffffff" opacity=".035"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="372" cy="342" rx="235" ry="118" fill="#080807" opacity=".5"/>
+    <ellipse cx="366" cy="305" rx="220" ry="103" fill="url(#plateGlow)"/>
+    <ellipse cx="366" cy="305" rx="166" ry="74" fill="#312f2c" opacity=".2"/>
+    <ellipse cx="366" cy="305" rx="126" ry="52" fill="#eee9df" opacity=".62"/>
+    <ellipse cx="366" cy="305" rx="214" ry="98" fill="none" stroke="url(#rim)" stroke-width="15"/>
+  </g>
+
+  <g filter="url(#softShadow)" transform="rotate(-9 585 275)">
+    <ellipse cx="595" cy="282" rx="160" ry="82" fill="#090807" opacity=".46"/>
+    <ellipse cx="584" cy="238" rx="148" ry="70" fill="url(#plateGlow)"/>
+    <ellipse cx="584" cy="238" rx="108" ry="46" fill="#ebe6dc" opacity=".58"/>
+    <ellipse cx="584" cy="238" rx="143" ry="66" fill="none" stroke="url(#rim)" stroke-width="12"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="555" cy="407" rx="160" ry="58" fill="#090807" opacity=".5"/>
+    <path d="M406 346c22 83 75 124 149 124 75 0 126-42 149-124Z" fill="#b9b1a5"/>
+    <ellipse cx="555" cy="346" rx="149" ry="66" fill="#f1ece2"/>
+    <ellipse cx="555" cy="346" rx="103" ry="39" fill="#4c4740" opacity=".2"/>
+    <ellipse cx="555" cy="346" rx="143" ry="61" fill="none" stroke="#fffaf0" stroke-opacity=".7" stroke-width="10"/>
+  </g>
+
+  <g opacity=".54">
+    <path d="M204 520c148 22 310 19 492-8" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity=".12"/>
+    <path d="M218 545c135 14 281 13 450-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity=".08"/>
+  </g>
+</svg>
